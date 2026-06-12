@@ -1,0 +1,15 @@
+body{
+    background-color: rgb(167, 199, 248);
+    text-align: center;
+}
+
+.circulo{
+    background-color: aliceblue;
+    padding: 2%;
+    margin: 2%;
+}
+
+.triangulo{
+    background-color: aliceblue;
+    padding: 2%;
+}
